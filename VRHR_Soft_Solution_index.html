@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VRHR Soft Solution</title>
+  <meta name="description" content="Software development, web pages and related services by VRHR Soft Solution" />
+  <style>
+    :root{--bg:#f7fafc;--card:#ffffff;--accent:#2563eb;--muted:#6b7280;--text:#0f1724}
+    *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial;background:var(--bg);color:var(--text);line-height:1.5}
+    .wrap{max-width:980px;margin:36px auto;padding:22px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .logo{font-weight:800;font-size:20px;color:var(--accent)}
+    nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-size:15px}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:22px;margin-top:18px;align-items:start}
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 20px rgba(16,24,40,0.06)}
+    h1{margin:0 0 8px;font-size:30px}
+    p.lead{color:var(--muted);margin:0 0 14px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:700}
+    .features{display:flex;gap:12px;margin-top:16px}
+    .feat{flex:1;padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(37,99,235,0.06),rgba(37,99,235,0.02));text-align:center}
+    footer{margin-top:30px;color:var(--muted);font-size:14px;text-align:center}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+    .service{background:rgba(15,23,36,0.02);padding:14px;border-radius:10px;text-align:center}
+    input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef6;background:transparent;color:var(--text)}
+    .small{color:var(--muted);font-size:14px}
+    @media (max-width:880px){.hero{grid-template-columns:1fr}.services{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">VRHR Soft Solution</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="card">
+          <h1>Software development & Web solutions</h1>
+          <p class="lead">We build custom software, webpages and other digital solutions to grow your business. Fast delivery, clear pricing, reliable support.</p>
+          <a class="btn" href="#contact">Get in touch</a>
+
+          <div class="features" style="margin-top:16px">
+            <div class="feat"><strong>Custom Software</strong><div class="small">Tailored apps & systems</div></div>
+            <div class="feat"><strong>Web Pages</strong><div class="small">Responsive, SEO-friendly</div></div>
+            <div class="feat"><strong>Support</strong><div class="small">Maintenance & updates</div></div>
+          </div>
+
+          <div style="margin-top:18px">
+            <h3 id="about">About VRHR Soft Solution</h3>
+            <p class="small">VRHR Soft Solution provides practical software and web development services — from single‑page websites to complex custom applications. We focus on speed, quality and clear communication.</p>
+          </div>
+
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3 id="services">Our Services</h3>
+          <div class="services">
+            <div class="service"><strong>Website Development</strong><div class="small">Landing pages, company sites, e-commerce</div></div>
+            <div class="service"><strong>Custom Software</strong><div class="small">Desktop, web & mobile apps</div></div>
+            <div class="service"><strong>Maintenance</strong><div class="small">Hosting, backups, updates</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="card">
+          <h3>Contact</h3>
+          <p class="small">Call or message — we reply fast.</p>
+          <div style="margin-top:12px">
+            <p class="small">Phone: <a href="tel:+911234567890" style="color:var(--accent)">+91 1234567890</a></p>
+            <p class="small">Email: <a href="mailto:info@vrhrsoft.com" style="color:var(--accent)">info@vrhrsoft.com</a></p>
+            <a class="btn" href="tel:+911234567890">Call Now</a>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3 id="contact-form">Send a message</h3>
+          <!-- Simple form uses mailto. For server-backed form, ask to set up Formspree or Firebase. -->
+          <form action="mailto:info@vrhrsoft.com" method="post" enctype="text/plain">
+            <div style="margin-bottom:10px"><input name="Name" placeholder="Your name" required></div>
+            <div style="margin-bottom:10px"><input name="Phone" placeholder="Phone (optional)"></div>
+            <div style="margin-bottom:10px"><textarea name="Message" placeholder="Message" rows="4"></textarea></div>
+            <button class="btn" type="submit">Send</button>
+          </form>
+          <p class="small" style="margin-top:8px">Note: This opens your email client. For an on-site form, I can set up server handling.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="small">© <span id="year"></span> VRHR Soft Solution — All rights reserved</div>
+    </footer>
+  </div>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
